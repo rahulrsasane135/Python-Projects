@@ -1,0 +1,7 @@
+print("Hello, World!")
+print("This is a sample Python script.")
+print("Let's perform a simple calculation:")
+print("5 + 3 =", 5 + 3)
+print("Thank you for running this script!")
+print("5+2+30+0")
+print("5+3=", 5 + 8 )
